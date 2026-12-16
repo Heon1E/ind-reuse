@@ -338,7 +338,6 @@ function sendOrder(ref,d){
   const fd=new FormData();
   const rows=[
     ['신청번호',ref],['접수일시',when],['회사명',v('#company')],['수거 위치',v('#addr')],
-    ['GPS',gps?`${gps.lat.toFixed(5)}, ${gps.lon.toFixed(5)}  https://maps.google.com/?q=${gps.lat},${gps.lon}`:'미사용'],
     ['수량 (빈 IBC)',q.value+'개'],['선호 연락 방법',via()==='phone'?'전화':'이메일'],
     ['전화',v('#phone')||'-'],['이메일',v('#email')||'-'],
     ['직전 내용물',v('#prev')||'-'],
