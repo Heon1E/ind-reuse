@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IND ReUse Network – Pickup request</title>
+<meta name="claude:search" content="A mobile pickup request form for returning empty IBC tote containers, opened by scanning a QR code on the container. The user enters company, pickup location, number of IBCs and an email, can optionally add previous contents, a safety data sheet and photos, and can create an account so details are filled in next time. Clean navy and white app-style form with a language switch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#0d1220);--card:light-dark(#fff,#161d30);--ink:light-dark(#1c1f26,#eef0f5);--sub:light-dark(#5b6070,#a7adbd);--line:light-dark(#dcdfe5,#2b3348);--navy:#043491;--navy2:light-dark(#043491,#7f9cf0);--green:#2e8b57;--yel:#ffd24a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"Noto Sans KR","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--navy);color:#fff;padding:0 0 56px}
+.bar{background:#fff;padding:12px 16px;border-bottom:1px solid #dcdfe5}
+.logo{height:26px;width:auto;flex:none;max-width:60%}
+.hero{padding:0 16px}
+.top{max-width:560px;margin:auto;display:flex;align-items:center;gap:10px}
+.lang{margin-inline-start:auto;min-height:40px;border:1px solid #dcdfe5;border-radius:999px;background:#fff;color:#043491;font-weight:700;font-size:15px;padding:0 12px;color-scheme:light}
+.lang button{background:#fff;border:1px solid #dcdfe5;border-radius:999px;color:#043491;padding:4px 9px;font-size:13px;min-height:32px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#043491;border-color:#043491;color:#fff;font-weight:700}
+.hero{max-width:560px;margin:18px auto 0}
+.hero h1{font-size:30px;line-height:1.1;margin:0 0 6px;font-weight:800}
+.hero p{margin:0;opacity:.85;font-size:15px}
+</style>
+<header>
+  <div class="bar"><div class="top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="2.53 2.85 563.17 70.30" class="logo" role="img" aria-label="IND ReUse Network" xmlns:c2pa="http://c2pa.org/manifest"><g transform="translate(0.00 0.00) scale(0.63333)"><path d="M76.42 14.89A48 48 0 0 1 76.42 105.11" fill="none" stroke="#043491" stroke-width="12"/><polygon points="63.26,109.9 80.18,115.45 72.66,94.77" fill="#043491"/><path d="M43.58 105.11A48 48 0 0 1 43.58 14.89" fill="none" stroke="#007538" stroke-width="12"/><polygon points="56.74,10.1 39.82,4.55 47.34,25.23" fill="#007538"/><rect x="56" y="33" width="8" height="6" rx="1.5" fill="#043491"/><rect x="40.5" y="39.5" width="39" height="41" rx="5" fill="none" stroke="#043491" stroke-width="5"/><path d="M53.5 41V79M66.5 41V79M42 53H78M42 67H78" stroke="#043491" stroke-width="3"/></g><path d="M89.46666666666667 52.7V23.3H97.78266666666667V52.7Z M103.70466666666667 52.7V23.3H110.55066666666667L126.76266666666668 42.872H123.52866666666668V23.3H131.67666666666668V52.7H124.83066666666667L108.61866666666667 33.128H111.85266666666666V52.7Z M137.55666666666667 52.7V23.3H151.4586666666667Q156.33066666666667 23.3 160.02666666666667 25.106Q163.72266666666667 26.912000000000003 165.80166666666668 30.188000000000002Q167.88066666666668 33.464 167.88066666666668 38.0Q167.88066666666668 42.494 165.80166666666668 45.791Q163.72266666666667 49.088 160.02666666666667 50.894000000000005Q156.33066666666667 52.7 151.4586666666667 52.7ZM145.87266666666667 46.064H151.12266666666667Q153.64266666666668 46.064 155.51166666666668 45.119Q157.38066666666668 44.17400000000001 158.4306666666667 42.34700000000001Q159.48066666666668 40.52 159.48066666666668 38.0Q159.48066666666668 35.438 158.4306666666667 33.632000000000005Q157.38066666666668 31.826 155.51166666666668 30.881Q153.64266666666668 29.936 151.12266666666667 29.936H145.87266666666667Z" fill="#007538"/><path d="M183.0006666666667 52.7V23.3H196.4406666666667Q200.4726666666667 23.3 203.3916666666667 24.602Q206.3106666666667 25.904 207.9066666666667 28.361Q209.5026666666667 30.818 209.5026666666667 34.178Q209.5026666666667 37.496 207.9066666666667 39.911Q206.3106666666667 42.326 203.3916666666667 43.607Q200.4726666666667 44.888000000000005 196.4406666666667 44.888000000000005H187.6206666666667L191.3166666666667 41.402V52.7ZM201.1866666666667 52.7 193.8786666666667 41.99H202.7406666666667L210.0906666666667 52.7ZM191.3166666666667 42.284000000000006 187.6206666666667 38.462H195.9366666666667Q198.54066666666668 38.462 199.8216666666667 37.328Q201.1026666666667 36.194 201.1026666666667 34.178Q201.1026666666667 32.120000000000005 199.8216666666667 30.986000000000004Q198.54066666666668 29.852 195.9366666666667 29.852H187.6206666666667L191.3166666666667 26.03Z M221.7246666666667 34.682H235.3746666666667V40.898H221.7246666666667ZM222.3126666666667 46.274H237.68466666666671V52.7H214.0806666666667V23.3H237.1386666666667V29.726000000000003H222.3126666666667Z M255.8706666666667 53.288000000000004Q249.3606666666667 53.288000000000004 245.7066666666667 49.718Q242.05266666666668 46.148 242.05266666666668 39.596000000000004V23.3H250.36866666666668V39.344Q250.36866666666668 43.124 251.85966666666667 44.762Q253.35066666666668 46.400000000000006 255.9546666666667 46.400000000000006Q258.5586666666667 46.400000000000006 260.0286666666667 44.762Q261.4986666666667 43.124 261.4986666666667 39.344V23.3H269.6886666666667V39.596000000000004Q269.6886666666667 46.148 266.0346666666667 49.718Q262.3806666666667 53.288000000000004 255.8706666666667 53.288000000000004Z M285.64866666666666 53.288000000000004Q282.0366666666667 53.288000000000004 278.6976666666667 52.385000000000005Q275.3586666666667 51.482 273.25866666666667 50.054L275.9886666666667 43.922000000000004Q277.9626666666667 45.182 280.54566666666665 46.001000000000005Q283.1286666666667 46.82 285.6906666666667 46.82Q287.41266666666667 46.82 288.4626666666667 46.505Q289.5126666666667 46.190000000000005 289.9956666666667 45.665000000000006Q290.47866666666664 45.14 290.47866666666664 44.426Q290.47866666666664 43.418000000000006 289.55466666666666 42.830000000000005Q288.6306666666667 42.242000000000004 287.16066666666666 41.864000000000004Q285.6906666666667 41.486000000000004 283.90566666666666 41.108000000000004Q282.1206666666667 40.730000000000004 280.33566666666667 40.142Q278.55066666666664 39.554 277.0806666666666 38.609Q275.61066666666665 37.664 274.68666666666667 36.131Q273.7626666666667 34.598 273.7626666666667 32.246Q273.7626666666667 29.6 275.2116666666667 27.458000000000002Q276.66066666666666 25.316000000000003 279.5586666666667 24.014000000000003Q282.45666666666665 22.712 286.78266666666667 22.712Q289.68066666666664 22.712 292.47366666666665 23.363Q295.26666666666665 24.014 297.4506666666667 25.274L294.88866666666667 31.448Q292.78866666666664 30.314 290.73066666666665 29.747Q288.67266666666666 29.18 286.74066666666664 29.18Q285.01866666666666 29.18 283.96866666666665 29.537Q282.91866666666664 29.894000000000002 282.45666666666665 30.482Q281.99466666666666 31.07 281.99466666666666 31.826Q281.99466666666666 32.792 282.8976666666666 33.359Q283.80066666666664 33.926 285.29166666666663 34.283Q286.78266666666667 34.64 288.5676666666667 35.018Q290.35266666666666 35.396 292.13766666666663 35.963Q293.92266666666666 36.53 295.3926666666666 37.475Q296.86266666666666 38.42 297.7656666666667 39.953Q298.6686666666667 41.486000000000004 298.6686666666667 43.79600000000001Q298.6686666666667 46.358000000000004 297.2196666666667 48.521Q295.77066666666667 50.684000000000005 292.89366666666666 51.986000000000004Q290.01666666666665 53.288000000000004 285.64866666666666 53.288000000000004Z M310.13466666666665 34.682H323.7846666666666V40.898H310.13466666666665ZM310.72266666666667 46.274H326.0946666666666V52.7H302.49066666666664V23.3H325.54866666666663V29.726000000000003H310.72266666666667Z" fill="#043491"/><path d="M341.21466666666663 52.7V23.3H344.6586666666666L364.1046666666666 47.45H362.29866666666663V23.3H366.4986666666666V52.7H363.0546666666666L343.6086666666666 28.55H345.4146666666666V52.7Z M379.1406666666666 35.984H394.26066666666657V39.554H379.1406666666666ZM379.5186666666666 49.046H396.65466666666657V52.7H375.3186666666666V23.3H396.0666666666666V26.954H379.5186666666666Z M409.29666666666657 52.7V26.954H399.2166666666666V23.3H423.53466666666657V26.954H413.4546666666666V52.7Z M434.5386666666666 52.7 424.71066666666655 23.3H429.0366666666666L438.06666666666655 50.432H435.8826666666666L445.24866666666657 23.3H449.11266666666654L458.26866666666655 50.432H456.1686666666666L465.3246666666666 23.3H469.31466666666654L459.48666666666657 52.7H455.07666666666654L446.50866666666656 27.542H447.64266666666657L439.03266666666656 52.7Z M487.4166666666666 53.036Q484.05666666666656 53.036 481.17966666666655 51.902Q478.30266666666654 50.768 476.2026666666666 48.731Q474.10266666666655 46.694 472.92666666666656 43.964Q471.7506666666666 41.234 471.7506666666666 38.0Q471.7506666666666 34.766000000000005 472.92666666666656 32.036Q474.10266666666655 29.306 476.2026666666666 27.269000000000002Q478.30266666666654 25.232000000000003 481.1586666666666 24.098000000000003Q484.0146666666666 22.964000000000002 487.4166666666666 22.964000000000002Q490.77666666666653 22.964000000000002 493.61166666666657 24.077Q496.44666666666654 25.19 498.5676666666666 27.227000000000004Q500.68866666666656 29.264000000000003 501.84366666666654 31.994000000000003Q502.99866666666657 34.724000000000004 502.99866666666657 38.0Q502.99866666666657 41.276 501.84366666666654 44.006Q500.68866666666656 46.736000000000004 498.5676666666666 48.773Q496.44666666666654 50.81 493.61166666666657 51.923Q490.77666666666653 53.036 487.4166666666666 53.036ZM487.4166666666666 49.298Q489.85266666666655 49.298 491.93166666666656 48.458Q494.01066666666657 47.618 495.5436666666666 46.08500000000001Q497.07666666666654 44.55200000000001 497.9376666666666 42.494Q498.7986666666666 40.436 498.7986666666666 38.0Q498.7986666666666 35.564 497.9376666666666 33.506Q497.07666666666654 31.448 495.5436666666666 29.915Q494.01066666666657 28.382 491.93166666666656 27.542Q489.85266666666655 26.702 487.4166666666666 26.702Q484.93866666666656 26.702 482.85966666666656 27.542Q480.78066666666655 28.382 479.2266666666666 29.915Q477.67266666666654 31.448 476.81166666666655 33.506Q475.95066666666656 35.564 475.95066666666656 38.0Q475.95066666666656 40.436 476.81166666666655 42.494Q477.67266666666654 44.55200000000001 479.2266666666666 46.08500000000001Q480.78066666666655 47.618 482.85966666666656 48.458Q484.93866666666656 49.298 487.4166666666666 49.298Z M509.4246666666666 52.7V23.3H520.8906666666666Q524.7546666666666 23.3 527.4846666666666 24.518Q530.2146666666666 25.736 531.6846666666665 28.046Q533.1546666666666 30.356 533.1546666666666 33.548Q533.1546666666666 36.74 531.6846666666665 39.028999999999996Q530.2146666666666 41.318 527.4846666666666 42.536Q524.7546666666666 43.754000000000005 520.8906666666666 43.754000000000005H511.7346666666666L513.6246666666666 41.822V52.7ZM529.0806666666666 52.7 521.6046666666666 42.032000000000004H526.0986666666665L533.6586666666666 52.7ZM513.6246666666666 42.242000000000004 511.7346666666666 40.184000000000005H520.7646666666666Q524.7966666666666 40.184000000000005 526.8756666666666 38.441Q528.9546666666666 36.698 528.9546666666666 33.548Q528.9546666666666 30.398 526.8756666666666 28.676000000000002Q524.7966666666666 26.954 520.7646666666666 26.954H511.7346666666666L513.6246666666666 24.854000000000003Z M543.6546666666666 45.602000000000004 543.4446666666665 40.478 560.1186666666666 23.3H564.9066666666665L552.0126666666666 36.908L549.6606666666665 39.512ZM539.9586666666665 52.7V23.3H544.1586666666666V52.7ZM560.7906666666665 52.7 548.7366666666666 38.672000000000004 551.5506666666665 35.564 565.7046666666665 52.7Z" fill="#043491"/></svg>
+    <select class="lang" id="lang" aria-label="Language"></select>
+  </div></div>
+  <div class="hero">
+    <h1 data-t="title"></h1>
+    <p data-t="lead"></p>
+  </div>
+</header>
+
+<style>
+main{max-width:560px;margin:-40px auto 0;padding:0 12px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
+.member{display:flex;gap:12px;align-items:flex-start;border-inline-start:5px solid var(--yel)}
+.member b{display:block;font-size:16px}.member p{margin:2px 0 10px;color:var(--sub);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+.btn.pri{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.big{width:100%;min-height:54px;font-size:18px;font-weight:800}
+label.f{display:block;font-weight:700;margin:0 0 6px}
+.req{color:#d33;margin-inline-start:3px}
+.opt{font-weight:400;color:var(--sub);font-size:13px;margin-inline-start:6px}
+.in{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;background:transparent;padding:10px 12px;font-size:16px}
+textarea.in{min-height:72px;resize:vertical}
+.in::placeholder{color:light-dark(#a3a8b4,#5c6479);opacity:1}
+.in:focus::placeholder{color:transparent}
+.row{margin-bottom:16px}
+.hint{font-size:13px;color:var(--sub);margin-top:5px}
+.qty{display:grid;grid-template-columns:repeat(2,minmax(40px,58px)) minmax(64px,1fr) repeat(2,minmax(40px,58px));gap:6px}
+.qty button{min-height:56px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:22px;font-weight:700;cursor:pointer;padding:0}
+.qty button.x{font-size:16px;color:var(--navy2)}
+.qty input::-webkit-inner-spin-button,.qty input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.qty input{appearance:textfield;-moz-appearance:textfield;text-align:center;font-size:24px;font-weight:800;min-height:56px;padding:0 4px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg label{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:600;font-size:15px;text-align:center;padding:4px}
+.seg input{position:absolute;opacity:0}
+.seg input:checked+span{color:var(--navy2)}
+.seg label:has(input:checked){border:2px solid var(--navy2);background:light-dark(#eef2fc,#1d2846)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.thumbs div{position:relative;width:76px;height:76px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;line-height:1}
+details summary{cursor:pointer;font-weight:700;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:32px}
+details summary::after{content:"+";font-size:22px;color:var(--navy2)}
+details[open] summary::after{content:"–"}
+details[open] summary{margin-bottom:14px}
+.save{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.save input{width:22px;height:22px;margin-top:2px;flex:none}
+.msg{font-size:13px;color:#b45309;margin-top:6px}
+.note{font-size:13px;color:var(--sub);text-align:center;margin-top:14px}
+.done{text-align:center;padding:28px 18px}
+.done .ok{width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;margin:0 auto 12px;font-size:32px}
+.done h2{margin:0 0 6px;font-size:24px}
+.done code{font-size:18px;font-weight:800;color:var(--navy2)}
+.sso{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sso button{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:14px;line-height:1.2;text-align:start}
+.sso.three button{flex-direction:column;justify-content:center;gap:5px;min-height:66px;padding:6px 4px;text-align:center;white-space:nowrap}
+.sso i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800;font-size:13px}
+.welcome{background:light-dark(#eef2fc,#1d2846);border-radius:12px;padding:10px 12px;font-size:14px;margin-bottom:14px}
+.sample{font-size:12px;color:var(--sub);text-align:center;margin:8px 0 0}
+</style>
+<main>
+  <form id="f" novalidate>
+    <div class="card member" id="memberCard">
+      <div style="flex:1">
+        <div id="ssoBox">
+          <b data-t="memTitle"></b>
+          <p data-t="memBody"></p>
+          <div class="sso" id="sso"></div>
+          <p class="hint" style="margin:8px 0 0" data-t="ssoNote"></p>
+        </div>
+        <div id="who" hidden>
+          <b id="whoName"></b>
+          <p id="whoMail" style="margin:2px 0 8px"></p>
+          <button type="button" class="btn" id="signOut" data-t="signOut"></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="welcome" id="welcome" hidden></div>
+      <div class="row">
+        <label class="f" for="company"><span data-t="company"></span><span class="req">*</span></label>
+        <input class="in" id="company" data-ph="phCompany" autocomplete="organization" required>
+      </div>
+      <div class="row">
+        <label class="f" for="addr"><span data-t="where"></span><span class="req">*</span></label>
+        <button type="button" class="btn" id="geo" style="width:100%;margin-bottom:8px">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg>
+          <span data-t="useLoc"></span></button>
+        <textarea class="in" id="addr" data-ph="phAddr" autocomplete="street-address" required></textarea>
+        <div class="msg" id="geoMsg" hidden style="color:var(--sub)"></div>
+      </div>
+      <div class="row">
+        <label class="f" for="qty"><span data-t="qty"></span><span class="req">*</span></label>
+        <div class="qty">
+          <button type="button" class="x" data-d="-10" aria-label="−10">−10</button>
+          <button type="button" data-d="-1" aria-label="−1">−</button>
+          <input class="in" id="qty" type="number" inputmode="numeric" min="1" step="1" value="1" required>
+          <button type="button" data-d="1" aria-label="+1">+</button>
+          <button type="button" class="x" data-d="10" aria-label="+10">+10</button>
+        </div>
+        <div class="hint" data-t="qtyHint"></div>
+      </div>
+      <div class="row" style="margin-bottom:0">
+        <span class="f" style="display:block;font-weight:700;margin-bottom:6px"><span data-t="contactHow"></span><span class="req">*</span></span>
+        <div class="seg" role="radiogroup" style="margin-bottom:8px">
+          <label><input type="radio" name="via" value="phone" checked><span data-t="byPhone"></span></label>
+          <label><input type="radio" name="via" value="email"><span data-t="byEmail"></span></label>
+        </div>
+        <input class="in" id="email" data-ph="phEmail" type="email" autocomplete="email" inputmode="email" aria-label="Email" hidden>
+        <input class="in" id="phone" data-ph="phPhone" type="tel" autocomplete="tel" inputmode="tel" aria-label="Phone">
+        <div class="hint" id="viaHint" data-t="phoneHint"></div>
+      </div>
+    </div>
+
+    <details class="card" id="more">
+      <summary><span><span data-t="moreTitle"></span><span class="opt" data-t="optional"></span></span></summary>
+      <div class="row">
+        <label class="f" for="prev" data-t="prev"></label>
+        <input class="in" id="prev" data-ph="phPrev">
+      </div>
+      <div class="row">
+        <span class="f" style="display:block;font-weight:700;margin-bottom:6px" data-t="sds"></span>
+        <div class="seg" role="radiogroup">
+          <label><input type="radio" name="sds" value="later" checked><span data-t="sdsLater"></span></label>
+          <label><input type="radio" name="sds" value="now"><span data-t="sdsNow"></span></label>
+        </div>
+        <div id="sdsBox" hidden style="margin-top:8px">
+          <input class="in" id="sdsFile" type="file" accept=".pdf,image/*" style="padding-top:12px">
+        </div>
+        <div class="hint" data-t="sdsHint"></div>
+      </div>
+      <div class="row" style="margin-bottom:0">
+        <span class="f" style="display:block;font-weight:700;margin-bottom:6px" data-t="photos"></span>
+        <div class="two">
+          <label class="btn" style="width:100%"><input id="cam" type="file" accept="image/*" capture="environment" hidden multiple>
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="takePhoto"></span></label>
+          <label class="btn" style="width:100%"><input id="gal" type="file" accept="image/*" hidden multiple>
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 16l5-5 5 5 3-3 5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="gallery"></span></label>
+        </div>
+        <div class="thumbs" id="thumbs"></div>
+        <div class="hint" data-t="photoHint"></div>
+      </div>
+    </details>
+
+    <div class="card" id="saveCard">
+      <label class="save"><input type="checkbox" id="join"><span><b data-t="joinTitle"></b><br><span style="color:var(--sub);font-size:14px" data-t="joinBody"></span></span></label>
+    </div>
+
+    <button class="btn pri big" type="submit" data-t="submit"></button>
+    <p class="note"><span data-t="criteria"></span><br><span data-t="mailAlt"></span> <b>hi-lee@dw.onnet21.com</b></p>
+    <p class="sample" data-t="demo"></p>
+  </form>
+
+  <div class="card done" id="done" hidden>
+    <div class="ok">✓</div>
+    <h2 data-t="doneTitle"></h2>
+    <p data-t="doneBody"></p>
+    <p><span data-t="ref"></span><br><code id="refNo"></code></p>
+    <p id="doneSaved" style="color:var(--sub);font-size:14px" hidden data-t="doneSaved"></p>
+    <button class="btn" type="button" id="again" data-t="again"></button>
+  </div>
+</main>
+
+<script>
+{
+const L={
+en:{signedMember:"Signed in as a member",_:"English",title:"Return your empty IBCs",lead:"Scan, fill in four things, done. We'll check your request and get back to you.",memTitle:"Sign in once – never type it again",memBody:"Use an account you already have. Your company, location and contact details are filled in automatically next time.",cont:"Continue with {p}",ssoNote:"No new password. We only receive your name and email.",signedIn:"Signed in with {p}",signOut:"Sign out",company:"Company name",where:"Pickup location",useLoc:"Use my current location",qty:"Number of empty IBCs",qtyHint:"Type a number or use the buttons (±1, ±10)",email:"Email for confirmation",moreTitle:"SDS & IBC photos",optional:"optional – helps faster pickup",prev:"Previous contents (product name)",sds:"Safety Data Sheet (SDS)",sdsLater:"Send later",sdsNow:"Attach now",sdsHint:"Only needed if the reconditioner asks. We will email you if so.",photos:"Photos of the IBCs",takePhoto:"Take photo",gallery:"Choose from gallery",photoHint:"A photo of the nameplate is most useful.",joinTitle:"Or create a free account with these details",joinBody:"Your company, location and contact are saved – next time you only enter the quantity.",submit:"Request pickup",criteria:"IBCs must be completely empty and closed.",mailAlt:"Prefer email? Send photos and quantity to",demo:"Test version – social sign-in is simulated; requests are sent to IND.",doneTitle:"Request received",doneBody:"IND will review your request and contact you within 2 business days, by your preferred method.",ref:"Your request number",doneSaved:"Your details are saved for next time.",again:"New request",welcome:"Welcome back – your details are filled in. Just check the quantity.",locNo:"Location could not be read here. Please type the address.",locOk:"Address filled in from your location. Add the building, gate or warehouse after it.",err:"Please fill in the highlighted fields.",contactHow:"How should we contact you?",byEmail:"Email",byPhone:"Phone",emailHint:"We'll ask the reconditioner to contact you this way too.",phoneHint:"We'll ask the reconditioner to call you.",phCompany:"e.g. ABC Chemicals",phAddr:"e.g. 12 Harbour Road, Fremantle WA",phPhone:"e.g. 0412 345 678",phEmail:"e.g. name@company.com",phPrev:"e.g. Sodium hydroxide 25%",locWait:"Finding your location…",locCoord:"Location saved. Please add the street address after it.",locDemo:"Prototype: location is blocked here, so a sample address was filled in. Add the building, gate or warehouse after it.",demoAddr:"12 Harbour Road, Fremantle WA 6160, Australia"},
+ko:{signedMember:"회원으로 로그인됨",_:"한국어",title:"빈 IBC 회수 신청",lead:"QR을 찍고 4가지만 입력하면 끝. 확인 후 연락드리겠습니다.",memTitle:"한 번만 로그인하면 다시 입력할 필요가 없습니다",memBody:"쓰고 계신 계정으로 바로 가입됩니다. 다음 신청부터 회사명·위치·연락처가 자동으로 채워집니다.",cont:"{p}로 계속",ssoNote:"새 비밀번호가 필요 없고, 이름과 메일만 전달받습니다.",signedIn:"{p} 계정으로 로그인됨",signOut:"로그아웃",company:"회사명",where:"수거 위치",useLoc:"현재 위치 사용",qty:"빈 IBC 수량",qtyHint:"숫자를 입력하거나 버튼으로 조정 (±1, ±10)",email:"확인 메일 받을 주소",moreTitle:"SDS · 제품 사진",optional:"선택 – 입력하면 수거가 빨라집니다",prev:"직전 내용물 (제품명)",sds:"물질안전보건자료 (SDS)",sdsLater:"나중에 보내기",sdsNow:"지금 첨부",sdsHint:"재생업체가 요청할 때만 필요합니다. 필요하면 메일로 안내드립니다.",photos:"IBC 사진",takePhoto:"사진 찍기",gallery:"사진첩에서 선택",photoHint:"명판 사진이 가장 도움이 됩니다.",joinTitle:"또는 이 연락처로 무료 회원가입",joinBody:"회사명·위치·연락처가 자동 저장되어, 다음에는 수량만 입력하면 됩니다.",submit:"회수 신청",criteria:"IBC는 완전히 비우고 마개를 닫아 주세요.",mailAlt:"메일이 편하신가요? 사진과 수량을 보내 주세요:",demo:"테스트 버전 – 소셜 로그인은 모의 동작이며, 신청 내용은 IND 담당자에게 실제로 전달됩니다.",doneTitle:"신청이 접수되었습니다",doneBody:"IND가 확인 후 2영업일 안에 선택하신 방법으로 연락드리겠습니다.",ref:"신청 번호",doneSaved:"다음 신청을 위해 정보가 저장되었습니다.",again:"새 신청",welcome:"다시 오신 것을 환영합니다 – 정보가 채워져 있습니다. 수량만 확인하세요.",locNo:"여기서는 위치를 읽을 수 없습니다. 주소를 입력해 주세요.",locOk:"현재 위치로 주소를 채웠습니다. 뒤에 동·창고·출입구 등을 이어서 적어 주세요.",err:"표시된 항목을 입력해 주세요.",contactHow:"연락 받으실 방법",byEmail:"이메일",byPhone:"전화",emailHint:"재생업체에도 이 방법으로 연락하도록 안내합니다.",phoneHint:"재생업체에도 전화로 연락하도록 안내합니다.",phCompany:"예: ○○케미칼",phAddr:"예: 경기도 용인시 처인구 ○○로 12, 2공장",phPhone:"예: 010-1234-5678",phEmail:"예: name@company.co.kr",phPrev:"예: 가성소다 25%",locWait:"위치 확인 중…",locCoord:"위치가 저장되었습니다. 뒤에 주소를 이어서 적어 주세요.",locDemo:"시안: 여기서는 위치 권한이 막혀 예시 주소로 채웠습니다. 뒤에 동·창고·출입구 등을 이어서 적어 주세요.",demoAddr:"경기도 용인시 처인구 ○○로 12"},
+ja:{signedMember:"会員としてログイン中",_:"日本語",title:"空きIBCの回収依頼",lead:"QRを読み取り、4項目を入力するだけ。確認後、ご連絡いたします。",memTitle:"一度ログインすれば再入力は不要です",memBody:"お持ちのアカウントですぐ登録できます。次回から会社名・場所・連絡先が自動入力されます。",cont:"{p}で続ける",ssoNote:"新しいパスワードは不要です。受け取るのは氏名とメールのみです。",signedIn:"{p}でログイン中",signOut:"ログアウト",company:"会社名",where:"回収場所",useLoc:"現在地を使う",qty:"空きIBCの数量",qtyHint:"数字を入力、またはボタンで調整（±1、±10）",email:"確認メールの宛先",moreTitle:"SDS・製品写真",optional:"任意 – 回収がスムーズになります",prev:"前回の内容物（製品名）",sds:"安全データシート（SDS）",sdsLater:"後で送る",sdsNow:"今添付する",sdsHint:"再生業者から求められた場合のみ必要です。必要時はメールでご連絡します。",photos:"IBCの写真",takePhoto:"写真を撮る",gallery:"アルバムから選ぶ",photoHint:"銘板の写真が最も役立ちます。",joinTitle:"またはこの連絡先で無料会員登録",joinBody:"会社名・場所・連絡先が自動保存され、次回は数量だけの入力で済みます。",submit:"回収を依頼する",criteria:"IBCは完全に空にし、栓を閉めてください。",mailAlt:"メールでも受付:写真と数量を送付先へ",demo:"テスト版 – ソーシャルログインは模擬動作です。依頼内容はINDの担当者に届きます。",doneTitle:"依頼を受け付けました",doneBody:"INDが内容を確認し、2営業日以内にご希望の方法でご連絡いたします。",ref:"依頼番号",doneSaved:"次回のために情報を保存しました。",again:"新しい依頼",welcome:"おかえりなさい – 情報は入力済みです。数量だけご確認ください。",locNo:"ここでは位置情報を取得できません。住所を入力してください。",locOk:"現在地から住所を入力しました。続けて棟・倉庫・入口などを書き足してください。",err:"表示された項目を入力してください。",contactHow:"ご希望の連絡方法",byEmail:"メール",byPhone:"電話",emailHint:"再生業者にもこの方法でご連絡するよう案内します。",phoneHint:"再生業者にもお電話でご連絡するよう案内します。",phCompany:"例: ○○化学",phAddr:"例: 岡山県倉敷市水島○○町1-2",phPhone:"例: 090-1234-5678",phEmail:"例: name@company.co.jp",phPrev:"例: 苛性ソーダ 25%",locWait:"現在地を確認中…",locCoord:"位置を保存しました。続けて住所を書き足してください。",locDemo:"試作版: ここでは位置情報が使えないため、例の住所を入れました。続けて棟・倉庫・入口などを書き足してください。",demoAddr:"岡山県倉敷市水島○○町1-2"},
+es:{signedMember:"Sesión iniciada como miembro",_:"Español",title:"Devuelva sus IBC vacíos",lead:"Escanee, rellene cuatro datos y listo. Revisaremos su solicitud y le contactaremos.",memTitle:"Inicie sesión una vez y no vuelva a escribir",memBody:"Use una cuenta que ya tiene. La próxima vez, empresa, ubicación y contacto se rellenan solos.",cont:"Continuar con {p}",ssoNote:"Sin contraseña nueva. Solo recibimos su nombre y correo.",signedIn:"Sesión iniciada con {p}",signOut:"Cerrar sesión",company:"Nombre de la empresa",where:"Lugar de recogida",useLoc:"Usar mi ubicación actual",qty:"Número de IBC vacíos",qtyHint:"Escriba un número o use los botones (±1, ±10)",email:"Correo para la confirmación",moreTitle:"FDS y fotos de los IBC",optional:"opcional – agiliza la recogida",prev:"Contenido anterior (nombre del producto)",sds:"Ficha de datos de seguridad (FDS)",sdsLater:"Enviar más tarde",sdsNow:"Adjuntar ahora",sdsHint:"Solo si el reacondicionador la pide. Le avisaremos por correo.",photos:"Fotos de los IBC",takePhoto:"Hacer foto",gallery:"Elegir de la galería",photoHint:"La foto de la placa de identificación es la más útil.",joinTitle:"O cree una cuenta gratuita con estos datos",joinBody:"Empresa, ubicación y contacto se guardan: la próxima vez solo indica la cantidad.",submit:"Solicitar recogida",criteria:"Los IBC deben estar completamente vacíos y cerrados.",mailAlt:"¿Prefiere el correo? Envíe fotos y cantidad a",demo:"Versión de prueba – el inicio de sesión social es simulado; las solicitudes se envían a IND.",doneTitle:"Solicitud recibida",doneBody:"IND revisará su solicitud y le contactará en 2 días hábiles por el medio que prefiera.",ref:"Número de solicitud",doneSaved:"Sus datos quedan guardados para la próxima vez.",again:"Nueva solicitud",welcome:"Bienvenido de nuevo: sus datos ya están rellenados. Solo revise la cantidad.",locNo:"Aquí no se puede leer la ubicación. Escriba la dirección.",locOk:"Dirección rellenada con su ubicación. Añada después la nave, puerta o almacén.",err:"Complete los campos marcados.",contactHow:"¿Cómo prefiere que le contactemos?",byEmail:"Correo",byPhone:"Teléfono",emailHint:"También pediremos al reacondicionador que le contacte así.",phoneHint:"Pediremos al reacondicionador que le llame.",phCompany:"p. ej. Química Ejemplo",phAddr:"p. ej. Calle Mayor 12, Valencia",phPhone:"p. ej. 612 345 678",phEmail:"p. ej. nombre@empresa.es",phPrev:"p. ej. Sosa cáustica 25 %",locWait:"Buscando su ubicación…",locCoord:"Ubicación guardada. Añada después la dirección.",locDemo:"Prototipo: aquí la ubicación está bloqueada, así que se ha puesto una dirección de ejemplo. Añada después la nave, puerta o almacén.",demoAddr:"Calle Mayor 12, 46001 Valencia, España"},
+de:{signedMember:"Als Mitglied angemeldet",_:"Deutsch",title:"Leere IBCs zurückgeben",lead:"Scannen, vier Angaben machen, fertig. Wir prüfen Ihre Anfrage und melden uns.",memTitle:"Einmal anmelden – nie wieder tippen",memBody:"Nutzen Sie ein vorhandenes Konto. Firma, Standort und Kontakt werden beim nächsten Mal automatisch ausgefüllt.",cont:"Weiter mit {p}",ssoNote:"Kein neues Passwort. Wir erhalten nur Name und E-Mail.",signedIn:"Angemeldet mit {p}",signOut:"Abmelden",company:"Firmenname",where:"Abholort",useLoc:"Aktuellen Standort verwenden",qty:"Anzahl leerer IBCs",qtyHint:"Zahl eingeben oder Tasten nutzen (±1, ±10)",email:"E-Mail für die Bestätigung",moreTitle:"SDB & Fotos der IBCs",optional:"optional – beschleunigt die Abholung",prev:"Letzter Inhalt (Produktname)",sds:"Sicherheitsdatenblatt (SDB)",sdsLater:"Später senden",sdsNow:"Jetzt anhängen",sdsHint:"Nur nötig, wenn der Rekonditionierer es verlangt. Wir melden uns per E-Mail.",photos:"Fotos der IBCs",takePhoto:"Foto aufnehmen",gallery:"Aus Galerie wählen",photoHint:"Ein Foto des Typenschilds hilft am meisten.",joinTitle:"Oder kostenloses Konto mit diesen Angaben erstellen",joinBody:"Firma, Standort und Kontakt werden gespeichert – nächstes Mal geben Sie nur die Menge ein.",submit:"Abholung anfordern",criteria:"IBCs müssen vollständig entleert und verschlossen sein.",mailAlt:"Lieber per E-Mail? Fotos und Menge an",demo:"Testversion – die Social-Anmeldung ist simuliert; Anfragen gehen an IND.",doneTitle:"Anfrage erhalten",doneBody:"IND prüft Ihre Anfrage und meldet sich innerhalb von 2 Werktagen auf dem gewünschten Weg.",ref:"Ihre Anfragenummer",doneSaved:"Ihre Angaben sind für das nächste Mal gespeichert.",again:"Neue Anfrage",welcome:"Willkommen zurück – Ihre Angaben sind ausgefüllt. Bitte nur die Menge prüfen.",locNo:"Der Standort kann hier nicht gelesen werden. Bitte Adresse eingeben.",locOk:"Adresse aus Ihrem Standort übernommen. Ergänzen Sie danach Halle, Tor oder Lager.",err:"Bitte die markierten Felder ausfüllen.",contactHow:"Wie sollen wir Sie kontaktieren?",byEmail:"E-Mail",byPhone:"Telefon",emailHint:"Auch den Rekonditionierer bitten wir, Sie so zu kontaktieren.",phoneHint:"Wir bitten den Rekonditionierer, Sie anzurufen.",phCompany:"z. B. Muster Chemie",phAddr:"z. B. Industriestraße 5, Duisburg",phPhone:"z. B. 0171 2345678",phEmail:"z. B. name@firma.de",phPrev:"z. B. Natronlauge 25 %",locWait:"Standort wird ermittelt…",locCoord:"Standort gespeichert. Bitte die Adresse dahinter ergänzen.",locDemo:"Prototyp: Der Standort ist hier gesperrt, daher wurde eine Beispieladresse eingesetzt. Ergänzen Sie danach Halle, Tor oder Lager.",demoAddr:"Industriestraße 5, 47053 Duisburg, Deutschland"}
+};
+const $=s=>document.querySelector(s);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let lang=(store.get('ind_lang')||(navigator.language||'en').slice(0,2));if(!L[lang])lang='en';
+function t(k){return L[lang][k]??L.en[k]}
+function paint(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+  document.querySelectorAll('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));
+  $('#lang').innerHTML=Object.keys(L).map(k=>`<option value="${k}"${k===lang?' selected':''}>${L[k]._}</option>`).join('');
+  const m=store.get('ind_member');
+  if(m&&!$('#welcome').hidden)$('#welcome').textContent=t('welcome');
+  drawSSO();
+}
+$('#lang').addEventListener('change',e=>{lang=e.target.value;store.set('ind_lang',lang);paint()});
+
+function fillMember(){
+  const m=store.get('ind_member');if(!m)return;
+  $('#company').value=m.company||'';$('#addr').value=m.addr||'';$('#email').value=m.email||'';$('#phone').value=m.phone||'';$('#prev').value=m.prev||'';
+  if(m.via){const r=document.querySelector(`input[name=via][value=${m.via==='phone'?'phone':'email'}]`);if(r)r.checked=true;setVia()}
+  if(m.company){$('#welcome').hidden=false;$('#welcome').textContent=t('welcome')}
+  drawSSO();
+}
+const P={google:['Google','#4285F4','G'],apple:['Apple','#000','A'],facebook:['Facebook','#1877F2','f'],microsoft:['Microsoft','#737373','M'],kakao:['카카오','#FEE500','K','#191919'],naver:['네이버','#03C75A','N'],line:['LINE','#06C755','L'],yahoo:['Yahoo! JAPAN','#FF0033','Y']};
+const ORDER={ko:['google','kakao','naver'],ja:['line','google','yahoo','apple'],en:['google','apple','facebook','microsoft'],es:['google','facebook','apple','microsoft'],de:['google','apple','facebook','microsoft']};
+function drawSSO(){
+  const list=ORDER[lang]||ORDER.en;$('#sso').style.gridTemplateColumns=`repeat(${list.length===3?3:2},minmax(0,1fr))`;$('#sso').classList.toggle('three',list.length===3);
+  $('#sso').innerHTML=list.map(k=>`<button type="button" data-p="${k}" aria-label="${t('cont').replace('{p}',P[k][0])}"><i style="background:${P[k][1]};color:${P[k][3]||'#fff'}">${P[k][2]}</i>${P[k][0]}</button>`).join('');
+  const m=store.get('ind_member');
+  $('#ssoBox').hidden=!!m;$('#who').hidden=!m;$('#saveCard').hidden=!!m;
+  if(m){$('#whoName').textContent=P[m.provider]?t('signedIn').replace('{p}',P[m.provider][0]):t('signedMember');$('#whoMail').textContent=(m.via==='phone'?m.phone:m.email)||m.email||''}
+}
+$('#sso').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const old=store.get('ind_member')||{};
+  const m={...old,provider:b.dataset.p,email:old.email||$('#email').value||'buyer@example.com'};
+  store.set('ind_member',m);
+  if(!$('#email').value)$('#email').value=m.email;
+  drawSSO();fillMember();
+});
+$('#signOut').addEventListener('click',()=>{try{localStorage.removeItem('ind_member')}catch(e){};$('#welcome').hidden=true;['#company','#addr','#email','#phone','#prev'].forEach(s=>$(s).value='');drawSSO()});
+
+const q=$('#qty');
+const setQ=v=>{v=Math.max(1,Math.round(+v||1));q.value=v};
+document.querySelector('.qty').addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(b)setQ(+q.value+ +b.dataset.d)});
+q.addEventListener('blur',()=>setQ(q.value));
+
+let gps=null;
+function putAddr(text,key){
+  const el=$('#addr');el.value=text.replace(/[,\s]+$/,'')+', ';
+  const m=$('#geoMsg');m.hidden=false;m.textContent=t(key);
+  el.focus();const n=el.value.length;try{el.setSelectionRange(n,n)}catch(e){}
+  el.scrollTop=el.scrollHeight;
+}
+$('#geo').addEventListener('click',()=>{
+  const btn=$('#geo span');btn.textContent=t('locWait');
+  const done=()=>{btn.textContent=t('useLoc')};
+  const demo=()=>{done();putAddr(t('demoAddr'),'locDemo')};
+  if(!navigator.geolocation)return demo();
+  try{navigator.geolocation.getCurrentPosition(async p=>{
+    gps={lat:p.coords.latitude,lon:p.coords.longitude};
+    try{
+      const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${gps.lat}&lon=${gps.lon}&accept-language=${lang}`);
+      const j=await r.json();done();
+      if(j&&j.display_name)putAddr(j.display_name,'locOk');else throw 0;
+    }catch(e){done();putAddr(`GPS ${gps.lat.toFixed(5)}, ${gps.lon.toFixed(5)}`,'locCoord')}
+  },demo,{timeout:8000,enableHighAccuracy:true})}catch(e){demo()}
+});
+
+function via(){return document.querySelector('input[name=via]:checked').value}
+function setVia(){const v=via();$('#email').hidden=v!=='email';$('#phone').hidden=v!=='phone';const h=$('#viaHint');h.dataset.t=v==='email'?'emailHint':'phoneHint';h.textContent=t(h.dataset.t)}
+document.querySelectorAll('input[name=via]').forEach(r=>r.addEventListener('change',setVia));
+document.querySelectorAll('input[name=sds]').forEach(r=>r.addEventListener('change',()=>{$('#sdsBox').hidden=document.querySelector('input[name=sds]:checked').value!=='now'}));
+
+const photos=[];
+function addFiles(list){for(const f of list){if(!f.type.startsWith('image/'))continue;photos.push({u:URL.createObjectURL(f),f})}drawThumbs()}
+function drawThumbs(){$('#thumbs').innerHTML=photos.map((p,i)=>`<div><img src="${p.u}" alt=""><button type="button" data-i="${i}" aria-label="remove">×</button></div>`).join('')}
+$('#cam').addEventListener('change',e=>{addFiles(e.target.files);e.target.value=''});
+$('#gal').addEventListener('change',e=>{addFiles(e.target.files);e.target.value=''});
+$('#thumbs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;URL.revokeObjectURL(photos[b.dataset.i].u);photos.splice(+b.dataset.i,1);drawThumbs()});
+
+$('#f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const need=['#company','#addr',via()==='email'?'#email':'#phone'];let bad=null;
+  need.forEach(s=>{const el=$(s);const v=el.value.trim();const ok=v&&(s!=='#email'||/^\S+@\S+\.\S+$/.test(v))&&(s!=='#phone'||v.replace(/\D/g,'').length>=7);el.style.borderColor=ok?'':'#d33';if(!ok&&!bad)bad=el});
+  if(bad){bad.focus();return}
+  const d=new Date();const ref='RN-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+String(Math.floor(Math.random()*9000)+1000);
+  const saved=$('#join').checked||!!store.get('ind_member');
+  if(saved)store.set('ind_member',{...(store.get('ind_member')||{provider:'email'}),company:$('#company').value,addr:$('#addr').value,email:$('#email').value,phone:$('#phone').value,via:via(),gps,prev:$('#prev').value});
+  $('#refNo').textContent=ref;$('#doneSaved').hidden=!saved;
+  sendOrder(ref,d);
+  $('#f').hidden=true;$('#done').hidden=false;window.scrollTo({top:0,behavior:'smooth'});
+});
+
+/* 주문서 메일 발송 (FormSubmit → IND 담당자) */
+const ORDER_TO='hi-lee@dw.onnet21.com';
+function sendOrder(ref,d){
+  const v=s=>$(s).value.trim();
+  const m=store.get('ind_member');
+  const kst=new Date(d.getTime()+(d.getTimezoneOffset()+540)*60000);
+  const p2=n=>String(n).padStart(2,'0');
+  const when=`${kst.getFullYear()}-${p2(kst.getMonth()+1)}-${p2(kst.getDate())} ${p2(kst.getHours())}:${p2(kst.getMinutes())} (KST)`;
+  const sdsF=$('#sdsFile').files[0];
+  const sdsMode=document.querySelector('input[name=sds]:checked').value;
+  const fd=new FormData();
+  const rows=[
+    ['신청번호',ref],['접수일시',when],['회사명',v('#company')],['수거 위치',v('#addr')],
+    ['GPS',gps?`${gps.lat.toFixed(5)}, ${gps.lon.toFixed(5)}  https://maps.google.com/?q=${gps.lat},${gps.lon}`:'미사용'],
+    ['수량 (빈 IBC)',q.value+'개'],['선호 연락 방법',via()==='phone'?'전화':'이메일'],
+    ['전화',v('#phone')||'-'],['이메일',v('#email')||'-'],
+    ['직전 내용물',v('#prev')||'-'],
+    ['SDS',sdsMode==='now'&&sdsF?'첨부함':'나중에 제출'],
+    ['사진',photos.length?photos.length+'장 첨부':'없음'],
+    ['고객 화면 언어',L[lang]._],
+    ['회원',m?(m.provider&&m.provider!=='email'?(P[m.provider]?.[0]||m.provider)+' 로그인':'회원(연락처 가입)'):($('#join').checked?'신규 가입':'비회원')]
+  ];
+  rows.forEach(([k,val])=>fd.append(k,val));
+  fd.append('_subject',`[IBC 회수 신청] ${v('#company')} · ${q.value}개 · ${ref}`);
+  fd.append('_template','table');fd.append('_captcha','false');
+  if(v('#email'))fd.append('_replyto',v('#email'));
+  if(sdsMode==='now'&&sdsF)fd.append('SDS',sdsF,sdsF.name);
+  photos.forEach((p,i)=>fd.append('사진'+(i+1),p.f,p.f.name||('photo'+(i+1)+'.jpg')));
+  try{fetch('https://formsubmit.co/'+ORDER_TO,{method:'POST',body:fd,mode:'no-cors'}).catch(()=>{})}catch(e){}
+}
+$('#again').addEventListener('click',()=>{photos.forEach(p=>URL.revokeObjectURL(p.u));photos.length=0;drawThumbs();setQ(1);$('#done').hidden=true;$('#f').hidden=false;fillMember()});
+
+paint();fillMember();
+}
+</script>
+</body>
+</html>
